@@ -1,0 +1,86 @@
+{
+  "name": "Live Chat",
+  "slug": "live-chat",
+  "description": "Embed a chat widget on your website, manage conversations from an agent console, and follow up via email — powered by Commander Tables, Contacts, and Automations. Replaces Intercom, Drift, and Crisp.",
+  "category": "tool",
+  "framework": "react",
+  "tags": ["react", "typescript", "chat", "live-chat", "customer-support", "widget", "intercom", "drift", "crisp", "helpdesk", "messaging", "cx"],
+  "is_featured": true,
+  "difficulty": "advanced",
+  "estimated_time": "4-5 hours",
+  "commander_tools": ["Tables", "Contacts", "Automations", "Email", "Chats"],
+  "app_type": "cx+ex",
+  "sections": [
+    {
+      "id": "agent-console",
+      "name": "Agent Console",
+      "purpose": "Split-pane inbox: conversation list on left, active chat on right with message input, customer info sidebar",
+      "contentQuestions": [
+        "How many support agents will be handling conversations?",
+        "Do you need conversation assignment (auto-assign or manual pick)?",
+        "What information do you want to see about a visitor during a chat (page URL, browser, location)?",
+        "Do you use priority levels for conversations (normal, high, urgent)?"
+      ],
+      "designNotes": "Three-pane layout: conversation list (300px left), active chat (center, flexible), customer info sidebar (280px right). Conversation list shows avatar, visitor name, last message preview, timestamp, status dot. Active chat shows message thread with agent bubbles (light blue #EFF6FF) and customer bubbles (light grey #F3F4F6). Message input at bottom with send button, attachment, and internal note toggle."
+    },
+    {
+      "id": "chat-widget",
+      "name": "Chat Widget",
+      "purpose": "Embeddable chat widget for customer websites with pre-chat form, typing indicators, and file sharing",
+      "contentQuestions": [
+        "What is your company name (shown in the widget header)?",
+        "What welcome message should visitors see when they open the chat?",
+        "What message should show when your team is offline?",
+        "Do you want a pre-chat form (name, email) before visitors can message?",
+        "What position should the widget appear — bottom-right or bottom-left?"
+      ],
+      "designNotes": "Floating chat bubble (56px circle, primary blue) in bottom-right corner. Opens to a 380px wide, 520px tall chat panel. Header with company name and close button. Pre-chat form collects name and email. Message thread with typing indicator (three bouncing dots). Input bar with send button and file attachment. Minimize/maximize toggle. Mobile: full-width panel."
+    },
+    {
+      "id": "canned-responses",
+      "name": "Canned Responses",
+      "purpose": "Manage saved replies with shortcuts (type /greeting to insert), categories, and usage stats",
+      "contentQuestions": [
+        "What are your most common customer questions?",
+        "Do you have standard greetings or sign-off messages?",
+        "Would you like to categorise canned responses (e.g., Greetings, Pricing, Support, Billing)?",
+        "Do multiple agents share the same response library?"
+      ],
+      "designNotes": "Table view: shortcut, title, content preview, category badge, usage count, last used. Add/edit modal with shortcut (e.g., /greeting), title, content (textarea with variable support), and category dropdown. In the agent console message input, typing '/' triggers a dropdown overlay showing matching canned responses — click to insert."
+    },
+    {
+      "id": "widget-settings",
+      "name": "Widget Settings",
+      "purpose": "Configure widget appearance, welcome message, operating hours, pre-chat form fields, auto-reply",
+      "contentQuestions": [
+        "What are your support operating hours and timezone?",
+        "Do you want an auto-reply when all agents are busy?",
+        "Do you have a company logo URL for the widget?",
+        "What fields should the pre-chat form collect (name, email, phone, custom)?"
+      ],
+      "designNotes": "Settings form with live preview of the widget on the right side. Sections: Appearance (primary colour picker, company name, logo upload, position toggle), Messages (welcome, offline, auto-reply), Operating Hours (timezone dropdown, day-by-day schedule with start/end times), Pre-Chat Form (toggle enabled, drag-to-reorder fields, add custom fields). Save button with success toast."
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "purpose": "Metrics: open conversations, avg response time, resolution rate, satisfaction score, agent workload",
+      "contentQuestions": [
+        "What metrics matter most to your support team?",
+        "Do you want to track customer satisfaction (1-5 star rating after resolution)?",
+        "How many conversations per day do you expect?",
+        "Do you need agent-level performance metrics?"
+      ],
+      "designNotes": "Card grid layout. Row 1: 4 metric cards (open conversations, avg first response time, resolution rate, satisfaction score). Row 2: conversations trend line chart (last 30 days) and agent workload bar chart. Row 3: busiest hours heatmap (7x24 grid) and recent conversations list. Blue primary, green for resolved, yellow for waiting, red for urgent."
+    }
+  ],
+  "design": {
+    "colorPalette": "Trust-focused — blue (#2563EB) primary, white background, light blue (#EFF6FF) agent bubbles, light grey (#F3F4F6) customer bubbles, green (#059669) resolved, yellow (#D97706) waiting, red (#DC2626) urgent",
+    "typography": "Geist sans-serif throughout. Clear hierarchy: section headers, card titles, body text. Readable message font size (14-16px).",
+    "mood": "Professional, responsive, trustworthy. Chat should feel instant and personal."
+  },
+  "what_you_build": "A live chat system with an embeddable customer widget and an agent console for managing conversations. Replaces Intercom, Drift, and Crisp.",
+  "starter_prompt": "I want to build a live chat system using the WaymakerOS Live Chat blueprint. Use host_blueprint_get with blueprint_id \"live-chat\" to get the full blueprint, then guide me through building it.",
+  "seo_title": "Live Chat App Template — Build with AI | WaymakerOS",
+  "seo_description": "Build a custom live chat with embeddable widget, agent console, and email follow-up. Replaces Intercom — built on your data, in your workspace.",
+  "seo_keywords": ["live chat template", "customer chat widget builder", "intercom alternative open source"]
+}
