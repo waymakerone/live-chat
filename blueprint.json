@@ -4,11 +4,30 @@
   "description": "Embed a chat widget on your website, manage conversations from an agent console, and follow up via email — powered by Commander Tables, Contacts, and Automations. Replaces Intercom, Drift, and Crisp.",
   "category": "tool",
   "framework": "react",
-  "tags": ["react", "typescript", "chat", "live-chat", "customer-support", "widget", "intercom", "drift", "crisp", "helpdesk", "messaging", "cx"],
+  "tags": [
+    "react",
+    "typescript",
+    "chat",
+    "live-chat",
+    "customer-support",
+    "widget",
+    "intercom",
+    "drift",
+    "crisp",
+    "helpdesk",
+    "messaging",
+    "cx"
+  ],
   "is_featured": true,
   "difficulty": "advanced",
   "estimated_time": "4-5 hours",
-  "commander_tools": ["Tables", "Contacts", "Automations", "Email", "Chats"],
+  "commander_tools": [
+    "Tables",
+    "Contacts",
+    "Automations",
+    "Email",
+    "Chats"
+  ],
   "app_type": "cx+ex",
   "sections": [
     {
@@ -82,5 +101,12 @@
   "starter_prompt": "I want to build a live chat system using the WaymakerOS Live Chat blueprint. Use host_blueprint_get with blueprint_id \"live-chat\" to get the full blueprint, then guide me through building it.",
   "seo_title": "Live Chat App Template — Build with AI | WaymakerOS",
   "seo_description": "Build a custom live chat with embeddable widget, agent console, and email follow-up. Replaces Intercom — built on your data, in your workspace.",
-  "seo_keywords": ["live chat template", "customer chat widget builder", "intercom alternative open source"]
+  "seo_keywords": [
+    "live chat template",
+    "customer chat widget builder",
+    "intercom alternative open source"
+  ],
+  "topics": [
+    "customer-success"
+  ]
 }
